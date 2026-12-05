@@ -10,10 +10,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "86.64%",
     "uptimeYear": "97.16%",
-    "time": 919,
-    "timeDay": 798,
-    "timeWeek": 785,
-    "timeMonth": 805,
+    "time": 918,
+    "timeDay": 695,
+    "timeWeek": 790,
+    "timeMonth": 798,
     "timeYear": 885,
     "dailyMinutesDown": {
       "2026-07-27": 185,
@@ -38,11 +38,11 @@
     "icon": "https://avatars.githubusercontent.com/u/147415456?s=48&v=4",
     "slug": "rs-server-auxip",
     "status": "down",
-    "uptime": "93.58%",
-    "uptimeDay": "99.70%",
-    "uptimeWeek": "56.64%",
-    "uptimeMonth": "85.20%",
-    "uptimeYear": "92.62%",
+    "uptime": "93.50%",
+    "uptimeDay": "51.59%",
+    "uptimeWeek": "56.29%",
+    "uptimeMonth": "83.62%",
+    "uptimeYear": "92.49%",
     "time": 2711,
     "timeDay": 2633,
     "timeWeek": 1856,
@@ -109,7 +109,8 @@
       "2026-11-28": 1440,
       "2026-11-27": 239,
       "2026-12-01": 370,
-      "2026-12-04": 4
+      "2026-12-05": 419,
+      "2026-12-04": 278
     }
   },
   {
@@ -118,11 +119,11 @@
     "icon": "https://avatars.githubusercontent.com/u/147415456?s=48&v=4",
     "slug": "rs-server-cadip",
     "status": "down",
-    "uptime": "93.48%",
-    "uptimeDay": "99.72%",
-    "uptimeWeek": "56.65%",
-    "uptimeMonth": "85.21%",
-    "uptimeYear": "92.45%",
+    "uptime": "93.40%",
+    "uptimeDay": "51.61%",
+    "uptimeWeek": "56.30%",
+    "uptimeMonth": "83.62%",
+    "uptimeYear": "92.32%",
     "time": 396,
     "timeDay": 493,
     "timeWeek": 542,
@@ -189,7 +190,8 @@
       "2026-11-28": 1440,
       "2026-11-27": 238,
       "2026-12-01": 370,
-      "2026-12-04": 4
+      "2026-12-05": 419,
+      "2026-12-04": 278
     }
   },
   {
@@ -198,11 +200,11 @@
     "icon": "https://avatars.githubusercontent.com/u/147415456?s=48&v=4",
     "slug": "rs-server-catalog",
     "status": "down",
-    "uptime": "93.33%",
-    "uptimeDay": "99.73%",
-    "uptimeWeek": "56.65%",
-    "uptimeMonth": "85.21%",
-    "uptimeYear": "92.55%",
+    "uptime": "93.25%",
+    "uptimeDay": "51.62%",
+    "uptimeWeek": "56.30%",
+    "uptimeMonth": "83.63%",
+    "uptimeYear": "92.42%",
     "time": 857,
     "timeDay": 1738,
     "timeWeek": 1850,
@@ -268,7 +270,8 @@
       "2026-11-28": 1440,
       "2026-11-27": 238,
       "2026-12-01": 370,
-      "2026-12-04": 4
+      "2026-12-05": 419,
+      "2026-12-04": 277
     }
   },
   {
@@ -277,11 +280,11 @@
     "icon": "https://avatars.githubusercontent.com/u/147415456?s=48&v=4",
     "slug": "rs-server-frontend",
     "status": "down",
-    "uptime": "93.53%",
-    "uptimeDay": "99.74%",
-    "uptimeWeek": "56.66%",
-    "uptimeMonth": "85.21%",
-    "uptimeYear": "92.56%",
+    "uptime": "93.46%",
+    "uptimeDay": "51.64%",
+    "uptimeWeek": "56.30%",
+    "uptimeMonth": "83.63%",
+    "uptimeYear": "92.42%",
     "time": 299,
     "timeDay": 378,
     "timeWeek": 511,
@@ -346,7 +349,8 @@
       "2026-11-28": 1440,
       "2026-11-27": 238,
       "2026-12-01": 370,
-      "2026-12-04": 4
+      "2026-12-05": 419,
+      "2026-12-04": 277
     }
   },
   {
@@ -355,11 +359,11 @@
     "icon": "https://avatars.githubusercontent.com/u/147415456?s=48&v=4",
     "slug": "rs-server-staging",
     "status": "down",
-    "uptime": "93.56%",
-    "uptimeDay": "99.75%",
-    "uptimeWeek": "56.66%",
-    "uptimeMonth": "85.21%",
-    "uptimeYear": "92.42%",
+    "uptime": "93.48%",
+    "uptimeDay": "51.65%",
+    "uptimeWeek": "56.31%",
+    "uptimeMonth": "83.63%",
+    "uptimeYear": "92.29%",
     "time": 338,
     "timeDay": 432,
     "timeWeek": 529,
@@ -426,7 +430,8 @@
       "2026-11-28": 1440,
       "2026-11-27": 238,
       "2026-12-01": 369,
-      "2026-12-04": 4
+      "2026-12-05": 419,
+      "2026-12-04": 277
     }
   },
   {
@@ -435,11 +440,11 @@
     "icon": "https://avatars.githubusercontent.com/u/25801078?s=48&v=4",
     "slug": "stac-browser-cadip",
     "status": "down",
-    "uptime": "93.11%",
-    "uptimeDay": "99.77%",
-    "uptimeWeek": "56.67%",
-    "uptimeMonth": "85.21%",
-    "uptimeYear": "91.67%",
+    "uptime": "93.04%",
+    "uptimeDay": "51.67%",
+    "uptimeWeek": "56.31%",
+    "uptimeMonth": "83.63%",
+    "uptimeYear": "91.54%",
     "time": 784,
     "timeDay": 669,
     "timeWeek": 693,
@@ -509,7 +514,8 @@
       "2026-11-28": 1440,
       "2026-11-27": 237,
       "2026-12-01": 369,
-      "2026-12-04": 3
+      "2026-12-05": 419,
+      "2026-12-04": 277
     }
   },
   {
@@ -518,11 +524,11 @@
     "icon": "https://avatars.githubusercontent.com/u/25801078?s=48&v=4",
     "slug": "stac-browser-auxip",
     "status": "down",
-    "uptime": "93.56%",
-    "uptimeDay": "99.78%",
-    "uptimeWeek": "56.67%",
-    "uptimeMonth": "85.22%",
-    "uptimeYear": "92.39%",
+    "uptime": "93.48%",
+    "uptimeDay": "51.69%",
+    "uptimeWeek": "56.32%",
+    "uptimeMonth": "83.64%",
+    "uptimeYear": "92.26%",
     "time": 745,
     "timeDay": 674,
     "timeWeek": 729,
@@ -588,7 +594,8 @@
       "2026-11-28": 1440,
       "2026-11-27": 237,
       "2026-12-01": 369,
-      "2026-12-04": 3
+      "2026-12-05": 419,
+      "2026-12-04": 276
     }
   },
   {
@@ -597,11 +604,11 @@
     "icon": "https://avatars.githubusercontent.com/u/25801078?s=48&v=4",
     "slug": "stac-browser-catalog",
     "status": "down",
-    "uptime": "93.39%",
-    "uptimeDay": "99.79%",
-    "uptimeWeek": "56.68%",
-    "uptimeMonth": "85.22%",
-    "uptimeYear": "92.39%",
+    "uptime": "93.32%",
+    "uptimeDay": "51.70%",
+    "uptimeWeek": "56.32%",
+    "uptimeMonth": "83.64%",
+    "uptimeYear": "92.26%",
     "time": 761,
     "timeDay": 507,
     "timeWeek": 654,
@@ -667,7 +674,8 @@
       "2026-11-28": 1440,
       "2026-11-27": 237,
       "2026-12-01": 369,
-      "2026-12-04": 3
+      "2026-12-05": 420,
+      "2026-12-04": 276
     }
   },
   {
@@ -676,11 +684,11 @@
     "icon": "https://avatars.githubusercontent.com/u/39270919?s=48&v=4",
     "slug": "prefect",
     "status": "down",
-    "uptime": "93.79%",
-    "uptimeDay": "99.81%",
-    "uptimeWeek": "56.68%",
-    "uptimeMonth": "85.22%",
-    "uptimeYear": "92.67%",
+    "uptime": "93.72%",
+    "uptimeDay": "51.72%",
+    "uptimeWeek": "56.32%",
+    "uptimeMonth": "83.64%",
+    "uptimeYear": "92.53%",
     "time": 2014,
     "timeDay": 1050,
     "timeWeek": 1317,
@@ -745,7 +753,8 @@
       "2026-11-28": 1440,
       "2026-11-27": 237,
       "2026-12-01": 369,
-      "2026-12-04": 3
+      "2026-12-05": 420,
+      "2026-12-04": 276
     }
   },
   {
@@ -754,11 +763,11 @@
     "icon": "https://avatars.githubusercontent.com/u/17927519?s=200&v=4",
     "slug": "jupyter",
     "status": "down",
-    "uptime": "93.92%",
-    "uptimeDay": "99.82%",
-    "uptimeWeek": "56.69%",
-    "uptimeMonth": "85.22%",
-    "uptimeYear": "92.69%",
+    "uptime": "93.84%",
+    "uptimeDay": "51.73%",
+    "uptimeWeek": "56.33%",
+    "uptimeMonth": "83.64%",
+    "uptimeYear": "92.55%",
     "time": 992,
     "timeDay": 1155,
     "timeWeek": 1359,
@@ -822,7 +831,8 @@
       "2026-11-28": 1440,
       "2026-11-27": 236,
       "2026-12-01": 368,
-      "2026-12-04": 3
+      "2026-12-05": 420,
+      "2026-12-04": 275
     }
   },
   {
@@ -831,12 +841,12 @@
     "icon": "https://icons.duckduckgo.com/ip3/iam.ops.rs-python.eu.ico",
     "slug": "keycloak",
     "status": "down",
-    "uptime": "79.29%",
-    "uptimeDay": "99.83%",
-    "uptimeWeek": "56.69%",
-    "uptimeMonth": "85.22%",
-    "uptimeYear": "68.63%",
-    "time": 574,
+    "uptime": "79.23%",
+    "uptimeDay": "51.75%",
+    "uptimeWeek": "56.33%",
+    "uptimeMonth": "83.64%",
+    "uptimeYear": "68.50%",
+    "time": 576,
     "timeDay": 1164,
     "timeWeek": 1281,
     "timeMonth": 1292,
@@ -981,7 +991,8 @@
       "2026-11-28": 1440,
       "2026-11-27": 236,
       "2026-12-01": 368,
-      "2026-12-04": 2
+      "2026-12-05": 420,
+      "2026-12-04": 275
     }
   },
   {
@@ -990,11 +1001,11 @@
     "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Green_icon_-_Key.ZGH.png/250px-Green_icon_-_Key.ZGH.png",
     "slug": "api-key-manager",
     "status": "down",
-    "uptime": "93.93%",
-    "uptimeDay": "99.85%",
-    "uptimeWeek": "56.70%",
-    "uptimeMonth": "85.23%",
-    "uptimeYear": "92.69%",
+    "uptime": "93.85%",
+    "uptimeDay": "51.76%",
+    "uptimeWeek": "56.33%",
+    "uptimeMonth": "83.65%",
+    "uptimeYear": "92.56%",
     "time": 934,
     "timeDay": 1006,
     "timeWeek": 1132,
@@ -1057,7 +1068,8 @@
       "2026-11-28": 1440,
       "2026-11-27": 236,
       "2026-12-01": 368,
-      "2026-12-04": 2
+      "2026-12-05": 420,
+      "2026-12-04": 275
     }
   },
   {
@@ -1066,11 +1078,11 @@
     "icon": "https://avatars.githubusercontent.com/u/7195757?s=200&v=4",
     "slug": "grafana",
     "status": "down",
-    "uptime": "94.14%",
-    "uptimeDay": "99.86%",
-    "uptimeWeek": "56.71%",
-    "uptimeMonth": "85.23%",
-    "uptimeYear": "92.70%",
+    "uptime": "94.06%",
+    "uptimeDay": "51.78%",
+    "uptimeWeek": "56.34%",
+    "uptimeMonth": "83.65%",
+    "uptimeYear": "92.57%",
     "time": 1419,
     "timeDay": 1662,
     "timeWeek": 1801,
@@ -1133,7 +1145,8 @@
       "2026-11-28": 1440,
       "2026-11-27": 235,
       "2026-12-01": 368,
-      "2026-12-04": 2
+      "2026-12-05": 420,
+      "2026-12-04": 275
     }
   },
   {
@@ -1142,11 +1155,11 @@
     "icon": "https://avatars.githubusercontent.com/u/3380462?s=200&v=4",
     "slug": "prometheus",
     "status": "down",
-    "uptime": "93.88%",
-    "uptimeDay": "99.87%",
-    "uptimeWeek": "56.71%",
-    "uptimeMonth": "85.23%",
-    "uptimeYear": "92.70%",
+    "uptime": "93.80%",
+    "uptimeDay": "51.79%",
+    "uptimeWeek": "56.34%",
+    "uptimeMonth": "83.65%",
+    "uptimeYear": "92.57%",
     "time": 927,
     "timeDay": 1144,
     "timeWeek": 1245,
@@ -1209,7 +1222,8 @@
       "2026-11-28": 1440,
       "2026-11-27": 235,
       "2026-12-01": 368,
-      "2026-12-04": 2
+      "2026-12-05": 420,
+      "2026-12-04": 274
     }
   },
   {
@@ -1218,11 +1232,11 @@
     "icon": "https://avatars.githubusercontent.com/u/19367275?s=48&v=4",
     "slug": "neuvector",
     "status": "down",
-    "uptime": "93.85%",
-    "uptimeDay": "99.89%",
-    "uptimeWeek": "56.72%",
-    "uptimeMonth": "85.23%",
-    "uptimeYear": "92.50%",
+    "uptime": "93.77%",
+    "uptimeDay": "51.81%",
+    "uptimeWeek": "56.34%",
+    "uptimeMonth": "83.65%",
+    "uptimeYear": "92.37%",
     "time": 1462,
     "timeDay": 1212,
     "timeWeek": 1497,
@@ -1285,7 +1299,8 @@
       "2026-11-28": 1440,
       "2026-11-27": 235,
       "2026-12-01": 368,
-      "2026-12-04": 2
+      "2026-12-05": 420,
+      "2026-12-04": 274
     }
   },
   {
@@ -1294,12 +1309,12 @@
     "icon": "https://avatars.githubusercontent.com/u/13752566?s=200&v=4",
     "slug": "wazuh",
     "status": "down",
-    "uptime": "93.55%",
-    "uptimeDay": "99.90%",
-    "uptimeWeek": "56.72%",
-    "uptimeMonth": "85.23%",
-    "uptimeYear": "92.39%",
-    "time": 901,
+    "uptime": "93.47%",
+    "uptimeDay": "51.82%",
+    "uptimeWeek": "56.35%",
+    "uptimeMonth": "83.65%",
+    "uptimeYear": "92.26%",
+    "time": 902,
     "timeDay": 1285,
     "timeWeek": 1352,
     "timeMonth": 1359,
@@ -1362,7 +1377,8 @@
       "2026-11-28": 1440,
       "2026-11-27": 235,
       "2026-12-01": 367,
-      "2026-12-04": 1
+      "2026-12-05": 420,
+      "2026-12-04": 274
     }
   },
   {
@@ -1377,9 +1393,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 276,
-    "timeDay": 233,
-    "timeWeek": 320,
-    "timeMonth": 302,
+    "timeDay": 218,
+    "timeWeek": 318,
+    "timeMonth": 301,
     "timeYear": 281,
     "dailyMinutesDown": {}
   }
